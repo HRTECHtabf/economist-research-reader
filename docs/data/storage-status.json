@@ -8,10 +8,10 @@
     "publicCritical": 900
   },
   "sizes": {
-    "sourceMiB": 10.84,
-    "catalogMiB": 3.49,
-    "publicDataMiB": 30.1
+    "sourceMiB": 11.4,
+    "catalogMiB": 3.68,
+    "publicDataMiB": 31.57
   },
   "recommendations": [],
-  "checkedAt": "2026-11-28T11:50:18.485Z"
+  "checkedAt": "2026-12-04T05:51:13.942Z"
 }
