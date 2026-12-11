@@ -1,13 +1,18 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T05:43:55.773Z",
-  "issueKey": "2026.12.05",
-  "totalArticleCount": 1466,
+  "generatedAt": "2026-12-11T22:08:39.079Z",
+  "issueKey": "2026.12.12",
+  "totalArticleCount": 1538,
   "catalog": {
     "path": "catalog.json",
-    "version": "2026-12-04T05:43:55.773Z"
+    "version": "2026-12-11T22:08:39.079Z"
   },
   "englishIssues": {
+    "2026.12.12": {
+      "path": "fulltext-en/2026.12.12.json",
+      "version": "d8b860bf14772b25",
+      "articleCount": 72
+    },
     "2026.12.05": {
       "path": "fulltext-en/2026.12.05.json",
       "version": "9b7f42b95b339017",
