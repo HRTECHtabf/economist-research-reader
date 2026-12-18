@@ -1,11 +1,12 @@
 {
   "translationVersion": "fulltext-zh-tw-v2",
-  "articleCount": 1527,
-  "unavailableCount": 11,
-  "coveredArticleCount": 1538,
-  "partialArticleCount": 10,
-  "paragraphCount": 18074,
+  "articleCount": 1605,
+  "unavailableCount": 12,
+  "coveredArticleCount": 1617,
+  "partialArticleCount": 11,
+  "paragraphCount": 19334,
   "issueCounts": {
+    "2026.12.19": 78,
     "2026.12.12": 72,
     "2026.12.05": 74,
     "2026.11.28": 68,
@@ -28,5 +29,5 @@
     "2026.06.20": 74,
     "2026.06.13": 78
   },
-  "generatedAt": "2026-12-11T22:14:32.695Z"
+  "generatedAt": "2026-12-18T11:07:19.409Z"
 }

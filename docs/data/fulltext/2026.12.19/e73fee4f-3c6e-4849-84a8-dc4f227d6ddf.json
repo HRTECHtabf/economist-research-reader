@@ -1,0 +1,11 @@
+{
+  "id": "e73fee4f-3c6e-4849-84a8-dc4f227d6ddf",
+  "issueKey": "2026.12.19",
+  "sourceHash": "67c2c7fb20e642a1b30dd0f0ec4af7e0601110c67aa823d994df1869c3b2dde5",
+  "translationVersion": "fulltext-zh-tw-v2",
+  "unavailable": true,
+  "unavailableReason": "retry_exhausted_after_3_attempts",
+  "unavailableMessageZh": "繁中全文連續 3 次處理失敗，請先閱讀英文原文。",
+  "unavailableDetailZh": "第 11 段遺失阿拉伯數字（原文含：20）",
+  "recordedAt": "2026-12-18T11:07:19.001Z"
+}
