@@ -872,6 +872,28 @@
   ],
   "history": [
     {
+      "runId": 51940096488,
+      "runAttempt": 1,
+      "runUrl": "https://github.com/HRTECHtabf/economist-research-reader/actions/runs/51940096488",
+      "commitSha": "8c44b40d36f4dac8ddcddc45cafebedc047cf5d9",
+      "workflow": "watchdog",
+      "recordedAt": "2026-12-26T11:18:32.357Z",
+      "outcome": "failure",
+      "issueKey": "2026.12.19",
+      "systemicFailure": false,
+      "stages": {
+        "防呆核對": "failure"
+      },
+      "skippedArticleCount": 0,
+      "failedArticleCount": 1,
+      "diagnosis": {
+        "category": "watchdog_sync",
+        "cause": "上游已有更新，但 GitHub 資料或全文覆蓋率仍落後"
+      },
+      "detail": "上游 te_2026.12.26；GitHub 資料 te_2026.12.19；中文全文 1605 篇、隔離 12 篇，共 1617/1617；公開網站 te_2026.12.19",
+      "incidents": []
+    },
+    {
       "runId": 51932056126,
       "runAttempt": 1,
       "runUrl": "https://github.com/HRTECHtabf/economist-research-reader/actions/runs/51932056126",
@@ -9793,25 +9815,6 @@
       "commitSha": "5180e5d845ec56d89f288385493f903585951148",
       "workflow": "watchdog",
       "recordedAt": "2026-12-09T18:30:14.281Z",
-      "outcome": "success",
-      "issueKey": "2026.12.05",
-      "systemicFailure": false,
-      "stages": {
-        "防呆核對": "success"
-      },
-      "skippedArticleCount": 0,
-      "failedArticleCount": 0,
-      "diagnosis": null,
-      "detail": "上游 te_2026.12.05；GitHub 資料 te_2026.12.05；中文全文 1455 篇、隔離 11 篇，共 1466/1466；公開網站 te_2026.12.05",
-      "incidents": []
-    },
-    {
-      "runId": 48100308582,
-      "runAttempt": 1,
-      "runUrl": "https://github.com/HRTECHtabf/economist-research-reader/actions/runs/48100308582",
-      "commitSha": "40617526592f28b507f213d5f92876ce670b8f4c",
-      "workflow": "watchdog",
-      "recordedAt": "2026-12-08T15:59:46.062Z",
       "outcome": "success",
       "issueKey": "2026.12.05",
       "systemicFailure": false,
