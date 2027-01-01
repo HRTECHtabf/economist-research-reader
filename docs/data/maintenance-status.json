@@ -872,6 +872,28 @@
   ],
   "history": [
     {
+      "runId": 53143609989,
+      "runAttempt": 1,
+      "runUrl": "https://github.com/HRTECHtabf/economist-research-reader/actions/runs/53143609989",
+      "commitSha": "12e044f78cecaa6a4a639f7f25db8dfde0f9188b",
+      "workflow": "watchdog",
+      "recordedAt": "2027-01-01T13:15:06.850Z",
+      "outcome": "failure",
+      "issueKey": "2026.12.19",
+      "systemicFailure": false,
+      "stages": {
+        "防呆核對": "failure"
+      },
+      "skippedArticleCount": 0,
+      "failedArticleCount": 1,
+      "diagnosis": {
+        "category": "watchdog_sync",
+        "cause": "上游已有更新，但 GitHub 資料或全文覆蓋率仍落後"
+      },
+      "detail": "上游 te_2027.01.02；GitHub 資料 te_2026.12.19；中文全文 1605 篇、隔離 12 篇，共 1617/1617；公開網站 te_2026.12.19",
+      "incidents": []
+    },
+    {
       "runId": 52967043826,
       "runAttempt": 1,
       "runUrl": "https://github.com/HRTECHtabf/economist-research-reader/actions/runs/52967043826",
@@ -13370,28 +13392,6 @@
           "message": "第 6 段遺失阿拉伯數字（原文含：20）"
         }
       ]
-    },
-    {
-      "runId": 50279683384,
-      "runAttempt": 1,
-      "runUrl": "https://github.com/HRTECHtabf/economist-research-reader/actions/runs/50279683384",
-      "commitSha": "13cd62512925dd44d3d682ee64d4b3bba4f0236d",
-      "workflow": "watchdog",
-      "recordedAt": "2026-12-18T10:50:25.837Z",
-      "outcome": "failure",
-      "issueKey": "2026.12.12",
-      "systemicFailure": false,
-      "stages": {
-        "防呆核對": "failure"
-      },
-      "skippedArticleCount": 0,
-      "failedArticleCount": 1,
-      "diagnosis": {
-        "category": "watchdog_sync",
-        "cause": "上游已有更新，但 GitHub 資料或全文覆蓋率仍落後"
-      },
-      "detail": "上游 te_2026.12.19；GitHub 資料 te_2026.12.12；中文全文 1527 篇、隔離 11 篇，共 1538/1538；公開網站 te_2026.12.12",
-      "incidents": []
     }
   ],
   "updatedAt": "2026-12-31T12:45:39.180Z"
